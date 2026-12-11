@@ -1,86 +1,105 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:8b0000,100:0a0a0a&height=240&section=header&text=YOUR%20NAME&fontSize=60&fontColor=d4af37&fontAlignY=36&animation=fadeIn&desc=House%20Targaryen%20%E2%80%A2%20Fire%20%26%20Blood%20%E2%80%A2%20Code%20%26%20Dragons&descSize=18&descColor=ff4d4d&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a41,50:1e3d2f,100:1b2a41&height=230&section=header&text=Muneeb%20Ali&fontSize=58&fontColor=f3ead3&fontAlignY=38&animation=fadeIn&desc=EST.%20AI%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Software%20Craft&descSize=16&descColor=c19a6b&descAlignY=60" width="100%"/>
  
 <a href="https://github.com/itxalyee2-ship-it">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&width=800&height=45&lines=Dracarys.+%F0%9F%94%A5;AI+%26+Machine+Learning+Student;Forging+code+in+fire+and+blood;%24+python+train.py+--epochs+%E2%88%9E" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=C19A6B&center=true&vCenter=true&width=780&height=45&lines=AI+%26+Machine+Learning+Student;Turning+data+into+intelligent+solutions;Classic+taste.+Modern+code.;%24+python+train.py+--epochs+%E2%88%9E" alt="Typing SVG" />
 </a>
  
 <br/><br/>
  
-<img src="https://img.shields.io/badge/HOUSE-TARGARYEN-8b0000?style=for-the-badge&logo=github&logoColor=d4af37&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/SIGIL-THREE--HEADED%20DRAGON-d4af37?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/WORDS-FIRE%20%26%20BLOOD-dc143c?style=for-the-badge&labelColor=0a0a0a"/>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="./profile.jpg" width="200" alt="Muneeb Ali"/>
+    </td>
+    <td valign="middle">
+      <pre>
+ ┌──────────────────────────────┐
+ │  NAME     Muneeb Ali         │
+ │  FIELD    Artificial Intell. │
+ │  BASE     Your City, PK      │
+ │  STATUS   Learning • Building│
+ └──────────────────────────────┘
+      </pre>
+    </td>
+  </tr>
+</table>
+ 
+<br/>
+ 
+<img src="https://img.shields.io/badge/PYTHON-1b2a41?style=for-the-badge&logo=python&logoColor=f3ead3"/>
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-1e3d2f?style=for-the-badge&logoColor=f3ead3"/>
+<img src="https://img.shields.io/badge/DATA%20ANALYSIS-6d1f2c?style=for-the-badge&logoColor=f3ead3"/>
+<img src="https://img.shields.io/badge/OPEN%20TO-COLLABS-b5893c?style=for-the-badge&labelColor=1b2a41"/>
  
 <br/><br/>
  
-<img src="https://komarev.com/ghpvc/?username=itxalyee2-ship-it&label=Subjects%20Visited&color=8b0000&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=itxalyee2-ship-it&label=VISITORS&color=1e3d2f&style=flat-square" alt="Profile views"/>
  
 </div>
  
 ---
  
-## 🐉 The Dragon's Tale (About Me)
+## ✦ The Gentleman Coder (About)
  
-> *"Fire cannot kill a dragon."*
+> *"Good taste is timeless. So is clean code."*
  
-Main ek **AI / Machine Learning student** hoon jo data ko intelligent solutions mein badalta hai. Har bada system ek chhote commit se shuru hota hai, aur main roz naya code forge karta hoon.
+Main ek **AI / Machine Learning student** hoon. Mujhe data se patterns nikalna, models banana aur unhein clean, practical software mein badalna pasand hai. Style vintage, soch futuristic.
  
 ```text
-Realm        ->  Your University, Your City, Pakistan
+Field        ->  Artificial Intelligence
 Craft        ->  Python, Machine Learning, Data Analysis
-Dragon       ->  FraudLens (fraud detection engine)
-Creed        ->  Build small. Ship often. Learn in public.
-Conquest     ->  Become an AI engineer who builds things that matter
+Currently    ->  Building FraudLens (fraud detection)
+Philosophy   ->  Build small. Ship often. Learn in public.
+Goal         ->  AI engineer who builds things that matter
 ```
- 
-**⚔️ Open to:** Collaborations • Internships • Open-source alliances
  
 ---
  
-## 🔥 The Dragon's Arsenal (Tech Stack)
+## ✦ The Toolkit (Tech Stack)
  
-**Valyrian Tongues (Languages)**
+**Languages**
  
 <img src="https://skillicons.dev/icons?i=py,cpp,js,html,css&theme=dark" alt="Languages"/>
  
-**Dragonfire (AI / ML & Data)**
+**AI / ML & Data**
  
 <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv&theme=dark" alt="ML"/>
-<img src="https://img.shields.io/badge/NumPy-0a0a0a?style=for-the-badge&logo=numpy&logoColor=d4af37"/>
-<img src="https://img.shields.io/badge/Pandas-0a0a0a?style=for-the-badge&logo=pandas&logoColor=dc143c"/>
-<img src="https://img.shields.io/badge/Jupyter-0a0a0a?style=for-the-badge&logo=jupyter&logoColor=d4af37"/>
+<img src="https://img.shields.io/badge/NumPy-1b2a41?style=for-the-badge&logo=numpy&logoColor=c19a6b"/>
+<img src="https://img.shields.io/badge/Pandas-1b2a41?style=for-the-badge&logo=pandas&logoColor=c19a6b"/>
+<img src="https://img.shields.io/badge/Jupyter-1b2a41?style=for-the-badge&logo=jupyter&logoColor=c19a6b"/>
  
-**Armory (Tools)**
+**Tools**
  
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash&theme=dark" alt="Tools"/>
-<img src="https://img.shields.io/badge/Google%20Colab-0a0a0a?style=for-the-badge&logo=googlecolab&logoColor=d4af37"/>
-<img src="https://img.shields.io/badge/Kaggle-0a0a0a?style=for-the-badge&logo=kaggle&logoColor=dc143c"/>
+<img src="https://img.shields.io/badge/Colab-1b2a41?style=for-the-badge&logo=googlecolab&logoColor=c19a6b"/>
+<img src="https://img.shields.io/badge/Kaggle-1b2a41?style=for-the-badge&logo=kaggle&logoColor=c19a6b"/>
  
 ---
  
-## 🐲 Dragon Training (Skill Levels)
+## ✦ Craft Progress
  
 | Domain | Status | Details |
 | :-- | :--: | :-- |
-| Python for AI | ![](https://img.shields.io/badge/Dragon-Growing-dc143c?style=flat-square&labelColor=0a0a0a) | NumPy, Pandas, Matplotlib |
-| Machine Learning | ![](https://img.shields.io/badge/Dragon-Growing-dc143c?style=flat-square&labelColor=0a0a0a) | Decision Tree, KNN, model evaluation |
-| Data Analysis | ![](https://img.shields.io/badge/Dragon-Growing-dc143c?style=flat-square&labelColor=0a0a0a) | Cleaning, EDA, visualization |
-| Data Structures & Algorithms | ![](https://img.shields.io/badge/Dragon-Hatching-d4af37?style=flat-square&labelColor=0a0a0a) | Problem solving, complexity |
-| Deep Learning | ![](https://img.shields.io/badge/Dragon-Egg-6b7280?style=flat-square&labelColor=0a0a0a) | PyTorch and TensorFlow (up next) |
+| Python for AI | ![](https://img.shields.io/badge/In%20Progress-1e3d2f?style=flat-square) | NumPy, Pandas, Matplotlib |
+| Machine Learning | ![](https://img.shields.io/badge/In%20Progress-1e3d2f?style=flat-square) | Decision Tree, KNN, evaluation |
+| Data Analysis | ![](https://img.shields.io/badge/In%20Progress-1e3d2f?style=flat-square) | Cleaning, EDA, visualization |
+| Data Structures & Algorithms | ![](https://img.shields.io/badge/Started-b5893c?style=flat-square) | Problem solving, complexity |
+| Deep Learning | ![](https://img.shields.io/badge/Up%20Next-6d1f2c?style=flat-square) | PyTorch and TensorFlow |
  
 ---
  
-## 🏰 Dragons I Have Forged (Projects)
+## ✦ Selected Works (Projects)
  
 <details open>
-<summary><b>🔥 FraudLens</b> &nbsp;|&nbsp; Credit card fraud detection</summary>
+<summary><b>FraudLens</b> &nbsp;|&nbsp; Credit card fraud detection</summary>
  
 <br/>
  
 | Field | Detail |
 | :-- | :-- |
-| **Craft** | Decision Tree and KNN classifiers |
+| **Method** | Decision Tree and KNN classifiers |
 | **Language** | Python |
 | **Course** | Programming for AI |
 | **Repository** | [itxalyee2-ship-it/FraudLens](https://github.com/itxalyee2-ship-it/FraudLens) |
@@ -88,7 +107,7 @@ Conquest     ->  Become an AI engineer who builds things that matter
 </details>
  
 <details>
-<summary><b>🥚 Dragon Eggs</b> &nbsp;|&nbsp; Projects in the pipeline</summary>
+<summary><b>On the Drawing Board</b> &nbsp;|&nbsp; Coming next</summary>
  
 <br/>
  
@@ -102,30 +121,30 @@ Conquest     ->  Become an AI engineer who builds things that matter
  
 ---
  
-## ⚔️ The Iron Throne Stats
+## ✦ GitHub Analytics
  
 <div align="center">
  
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itxalyee2-ship-it&show_icons=true&hide_border=false&border_color=8b0000&bg_color=0a0a0a&title_color=dc143c&icon_color=d4af37&text_color=e5e5e5" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itxalyee2-ship-it&layout=compact&hide_border=false&border_color=8b0000&bg_color=0a0a0a&title_color=dc143c&text_color=e5e5e5" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=itxalyee2-ship-it&show_icons=true&bg_color=1b2a41&border_color=c19a6b&title_color=c19a6b&icon_color=b5893c&text_color=f3ead3" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itxalyee2-ship-it&layout=compact&bg_color=1b2a41&border_color=c19a6b&title_color=c19a6b&text_color=f3ead3" />
  
-<img src="https://streak-stats.demolab.com?user=itxalyee2-ship-it&background=0a0a0a&border=8b0000&stroke=8b0000&ring=dc143c&fire=d4af37&currStreakLabel=dc143c&sideLabels=d4af37&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" />
+<img src="https://streak-stats.demolab.com?user=itxalyee2-ship-it&background=1b2a41&border=c19a6b&stroke=c19a6b&ring=b5893c&fire=b5893c&currStreakLabel=c19a6b&sideLabels=c19a6b&currStreakNum=f3ead3&sideNums=f3ead3&dates=9aa5b1" />
  
 </div>
  
 ---
  
-## 🔥 Dragonfire Activity
+## ✦ Contribution Activity
  
 <div align="center">
  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=itxalyee2-ship-it&bg_color=0a0a0a&color=dc143c&line=8b0000&point=d4af37&area=true&area_color=8b0000&hide_border=true" alt="Activity graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=itxalyee2-ship-it&bg_color=1b2a41&color=f3ead3&line=c19a6b&point=b5893c&area=true&area_color=1e3d2f&hide_border=true" alt="Activity graph" width="100%"/>
  
 </div>
  
 ---
  
-## 🐍 The Serpent of Valyria (Contribution Snake)
+## ✦ Contribution Snake
  
 <div align="center">
  
@@ -133,11 +152,9 @@ Conquest     ->  Become an AI engineer who builds things that matter
  
 </div>
  
-> Yeh snake tabhi dikhega jab neeche wali `snake.yml` workflow ek baar chal chuki ho.
- 
 ---
  
-## 📜 Current Quest
+## ✦ Current Focus
  
 ```yaml
 learning:
@@ -155,20 +172,20 @@ open_to:
  
 ---
  
-## 🦅 Send a Raven (Connect)
+## ✦ Get in Touch
  
 <div align="center">
  
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-Send%20a%20Raven-8b0000?style=for-the-badge&logo=gmail&logoColor=d4af37&labelColor=0a0a0a"/></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-8b0000?style=for-the-badge&logo=linkedin&logoColor=d4af37&labelColor=0a0a0a"/></a>
-<a href="https://github.com/itxalyee2-ship-it"><img src="https://img.shields.io/badge/GitHub-Follow-8b0000?style=for-the-badge&logo=github&logoColor=d4af37&labelColor=0a0a0a"/></a>
-<a href="https://www.kaggle.com/YOUR_KAGGLE"><img src="https://img.shields.io/badge/Kaggle-Notebooks-8b0000?style=for-the-badge&logo=kaggle&logoColor=d4af37&labelColor=0a0a0a"/></a>
+<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-1b2a41?style=for-the-badge&logo=gmail&logoColor=c19a6b"/></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-1b2a41?style=for-the-badge&logo=linkedin&logoColor=c19a6b"/></a>
+<a href="https://github.com/itxalyee2-ship-it"><img src="https://img.shields.io/badge/GitHub-1b2a41?style=for-the-badge&logo=github&logoColor=c19a6b"/></a>
+<a href="https://www.kaggle.com/YOUR_KAGGLE"><img src="https://img.shields.io/badge/Kaggle-1b2a41?style=for-the-badge&logo=kaggle&logoColor=c19a6b"/></a>
  
 <br/><br/>
  
-<i>"When you play the game of code, you win or you merge."</i>
+<i>"Classic taste. Modern code."</i>
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:8b0000,100:0a0a0a&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a41,50:1e3d2f,100:1b2a41&height=110&section=footer" width="100%"/>
  
 </div>
  
